@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case study: building a product management function | Kolanu Consulting</title>
+  <meta name="description" content="How Kolanu helped a leading financial services company build a product management function: assessment, operating model design, training and results.">
+  <link rel="canonical" href="https://kolanu-consulting.com/case-studies/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Building a product management function for a financial services company">
+  <meta property="og:description" content="Assessment, product operating model, training and the results that followed.">
+  <meta property="og:url" content="https://kolanu-consulting.com/case-studies/">
+  <meta property="og:image" content="https://kolanu-consulting.com/og.png">
+  <meta name="theme-color" content="#1d1538">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/" aria-label="Kolanu Consulting home"><span class="brand-k" aria-hidden="true"></span>Kolanu <span class="brand-light">Consulting</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/#services">Services</a>
+        <a href="/case-studies/">Case study</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+        <a class="btn btn-primary" href="/#contact">Start a conversation</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile" hidden>
+      <a href="/#services">Services</a>
+      <a href="/case-studies/">Case study</a>
+      <a href="/#about">About</a>
+      <a href="/#contact">Contact</a>
+      <a class="btn btn-primary" href="/#contact">Start a conversation</a>
+    </nav>
+  </header>
+
+  <main id="main" class="article">
+    <header class="wrap"><div class="article-head">
+      <p class="kicker">Case study</p>
+      <h1>Building a product management function for a financial services company</h1>
+      <p class="lede">Kolanu partnered with a leading financial services company to establish a product management function from the ground up: a thorough assessment, a product operating model designed with their teams, and training that left the capability in-house. The result was a clearer portfolio, customer-led priorities and faster delivery.</p>
+    </div></header>
+
+    <div class="wrap"><div class="article-body">
+      <h2>The challenge</h2>
+      <p>The client recognised that stronger product management was needed to stay competitive in a fast-moving market. They wanted a product operating model that would let them manage their portfolio deliberately, respond to market demand and innovate around customers. What they lacked was the internal expertise and framework to build that function themselves.</p>
+
+      <h2>What we did</h2>
+      <h3>Assessment and strategy</h3>
+      <p>We reviewed the existing processes, organisational structure and product portfolio, and worked closely with stakeholders to understand business objectives and market dynamics. From that analysis we built a roadmap for a product management function aligned with the company's goals.</p>
+      <h3>Product operating model</h3>
+      <p>With cross-functional teams we designed the operating model: clear roles and responsibilities, key performance indicators, and standard processes for ideation, prioritisation, development and launch. Agile methods were introduced to speed up product iterations and improve collaboration between teams.</p>
+      <h3>Skills and training</h3>
+      <p>To make the capability last, we ran tailored training on product management practice, with workshops and coaching for product managers, so they had the tools and methods to drive outcomes after the engagement ended.</p>
+
+      <h2>Results</h2>
+      <dl class="results">
+        <div><dt>Improved portfolio management</dt><dd>A holistic view of the product portfolio, with informed decisions on investment, retirement of outdated offerings and allocation of resources against business goals and customer needs.</dd></div>
+        <div><dt>A customer-centric approach</dt><dd>Market research and user feedback now drive feature prioritisation and the delivery of solutions matched to evolving client needs.</dd></div>
+        <div><dt>Streamlined processes and higher efficiency</dt><dd>Standard processes and agile practice led to smoother workflows, better collaboration, faster time-to-market and shorter development cycles.</dd></div>
+      </dl>
+
+      <h2>In short</h2>
+      <p>With expertise in product management and a working knowledge of financial services, Kolanu helped the client build a product management function from scratch. The company now manages its portfolio with intent, drives innovation from customer evidence and delivers a better experience, with an operating model that will hold up as the market changes.</p>
+
+      <p class="article-cta"><a class="btn btn-primary" href="/#contact">Talk to us about a similar engagement</a></p>
+    </div></div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p>© 2026 Kolanu Consulting LLC. 254 Chapman Rd, Suite 209, Newark, DE 19702.</p>
+      <nav aria-label="Footer">
+        <a href="/#services">Services</a>
+        <a href="/case-studies/">Case study</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('mobile-nav');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function () {
+        var open = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!open));
+        btn.setAttribute('aria-label', open ? 'Open menu' : 'Close menu');
+        nav.hidden = open;
+      });
+      nav.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') { nav.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
+      });
+    })();
+  </script>
+</body>
+</html>
